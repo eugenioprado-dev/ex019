@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+<style>
+    /*   SELETORES PERSONALIZADOS
+        #    =  id
+        .    =  class
+        :    =  pseudo-classe
+        ::   =  pseudo-elemento
+        >    =  clildren ( filho )
+    */
+
+
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-image: linear-gradient(to right, rgb(154, 184, 211), rgb(113, 145, 155));
+    }
+    a{
+        color: brown;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    a:visited{
+        color: rgb(0, 0, 0);
+    }
+    a:hover{
+        text-decoration: underline;
+        color: brown;
+    }
+    a::after{
+        content: ' 🔗';
+    }
+
+</style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a href="https://github.com/eugenioprado-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.instagram.com/eugenioprado_/">Instagram</a></li>
+    </ul>
+    
+</body>
+</html>
